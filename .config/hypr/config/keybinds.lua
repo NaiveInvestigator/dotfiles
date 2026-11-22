@@ -35,7 +35,7 @@ hl.bind(mainMod .. " + SHIFT + V",      hl.dsp.exec_cmd("noctalia msg panel-togg
 -- ======= Window Cycling =======
 -- hl.bind("ALT + TAB",            hl.dsp.window.cycle_next())
 -- hl.bind("ALT + TAB",            hl.dsp.focus({ last = true }))
-hl.bind("ALT + TAB",            hl.dsp.exec_cmd("noctalia msg window-switcher"))
+hl.bind("ALT + TAB",            hl.dsp.exec_cmd("noctalia msg window-switcher hold"))
 -- hl.bind("ALT + SHIFT + TAB",   hl.dsp.focus({ cyclenext = true, prev = true }))
 
 -- ======= Grouping Windows =======

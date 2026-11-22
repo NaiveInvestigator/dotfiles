@@ -28,5 +28,8 @@ autoload -Uz add-zsh-hook
 add-zsh-hook preexec _tui_preexec
 add-zsh-hook precmd _tui_precmd
 
+# Makes CTRL + U work in bash
+bindkey '^U' backward-kill-line
+
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
