@@ -44,7 +44,7 @@ hl.window_rule({ name = "windowrule-20", match = { class = "^(kitty|Alacritty)$"
 hl.window_rule({ name = "windowrule-21", match = { class = "^(org.mozilla.firefox)$" },  no_blur  = true })
 
 hl.window_rule({ name = "windowrule-22", match = { class = "^(zen)$" },        opacity          = "0.80 0.80" })
-helium_opacity = hl.window_rule({ name = "windowrule-23", match = { class = "^(helium)$" }, opacity = "0.8" })
+hl.window_rule({ name = "windowrule-23", match = { class = "^(helium)$", tag = "negative:helium_opaque" }, opacity = "0.85 0.7" })
 hl.window_rule({ name = "windowrule-24", match = { class = "(firefox)" },      fullscreen_state = "0 2", sync_fullscreen = false })
 
 -- Decorations related to floating windows on workspaces 1 to 10

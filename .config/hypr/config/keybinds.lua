@@ -71,7 +71,7 @@ hl.bind(mainMod .. " + O",       hl.dsp.exec_cmd("killall -SIGUSR2 waybar"),    
 -- ======= Window Actions =======
 
 -- Toggle transparency of browser
-hl.bind(mainMod .. "+ grave", function() helium_opacity:set_enabled(not helium_opacity:is_enabled()) end)
+hl.bind(mainMod .. " + grave", hl.dsp.window.tag({ tag = "helium_opaque" }))
 
 -- Move window with mainMod + LMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true, description = "Move the window towards a direction" })
