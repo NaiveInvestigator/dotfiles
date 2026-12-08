@@ -20,6 +20,14 @@
       "/home/maelstrom/Pictures/live_wallpapers"
     ]
   },
+  "lockScreens": {
+    "dms": false,
+    "hyprlock": false,
+    "mode": "follow",
+    "noctalia": true,
+    "sddmImage": "",
+    "swaylock": false
+  },
   "performance": {
     "gpuPreference": "high"
   },
