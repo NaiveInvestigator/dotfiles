@@ -6,7 +6,7 @@ enable_screenshot_sounds = false
 background_opacity = 0.0
 capsule = true
 capsule_padding = 8.0
-center = [ "wallhaven", "media" ]
+center = [ "media" ]
 end = [ "bar", "privacy", "brightness", "bluetooth", "group:g3", "network", "battery", "clock", "tray", "notifications" ]
 margin_ends = 3
 radius = 80
@@ -85,7 +85,8 @@ pre_action_fade_seconds = 0
 auto_locate = true
 
 [lockscreen]
-blurred_desktop = true
+blurred_desktop = false
+wallpaper = "/home/maelstrom/.local/share/skwd-wall-v2/lockscreens/wallpaper-ade83256f271ff76.png"
 
 [lockscreen_widgets]
 enabled = true
@@ -249,7 +250,7 @@ browser_open_near_click = true
 browser_placement = "floating"
 
 [plugins]
-enabled = [ "noctalia/wallhaven", "goatnath/spotify-lyrics", "icefish/phone-connect" ]
+enabled = [ "goatnath/spotify-lyrics", "icefish/phone-connect" ]
 
 [shell]
 avatar_path = "/home/maelstrom/.config/noctalia/profile.png"
@@ -291,12 +292,15 @@ telemetry_enabled = true
 cpu_poll_seconds = 5
 
 [theme]
+builtin = "Noctalia"
 community_palette = "Ayu Red"
+custom_palette = "skwd-wall"
 mode = "dark"
-source = "wallpaper"
+source = "custom"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    community_ids = [ "zen-browser", "heroiclauncher" ]
+    community_ids = [ "zen-browser", "heroiclauncher", "lazygit", "oh-my-posh", "tmux" ]
     enable_builtin_templates = false
 
         [theme.templates.user.fastfetch]
@@ -343,21 +347,22 @@ source = "wallpaper"
 
 [wallpaper]
 directory = "/home/maelstrom/Pictures/"
+enabled = false
 transition_on_startup = true
 
     [wallpaper.automation]
     enabled = true
-    interval_seconds = 350
+    interval_seconds = 150
     recursive = true
 
     [wallpaper.default]
-    path = "/home/maelstrom/Pictures/static_wallpapers/Bg346.JPG"
+    path = "/home/maelstrom/Pictures/static_wallpapers/russia_sunset_buildings_clouds_beautiful_evening_night_sky.jpg"
 
     [wallpaper.last]
-    path = "/home/maelstrom/Pictures/static_wallpapers/Bg346.JPG"
+    path = "/home/maelstrom/Pictures/static_wallpapers/russia_sunset_buildings_clouds_beautiful_evening_night_sky.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/maelstrom/Pictures/static_wallpapers/Bg346.JPG"
+    path = "/home/maelstrom/Pictures/static_wallpapers/russia_sunset_buildings_clouds_beautiful_evening_night_sky.jpg"
 
 [widget.active_window]
 max_length = 150
@@ -394,9 +399,6 @@ hide_inactive = true
 
 [widget.volume]
 show_label = false
-
-[widget.wallhaven]
-type = "noctalia/wallhaven:wallhaven"
 
 [widget.workspaces]
 hide_when_empty = true
