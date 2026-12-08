@@ -11,6 +11,7 @@
     }
   },
   "general": {
+    "notifyOnWallpaperChange": false,
     "randomInterval": 120,
     "randomRotate": true
   },
