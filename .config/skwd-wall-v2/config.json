@@ -236,7 +236,25 @@
     },
     "version": 1
   },
+  "sources": {
+    "bing": {
+      "enabled": true
+    },
+    "pexels": {
+      "enabled": true,
+      "showApplyButton": false
+    },
+    "unsplash": {
+      "enabled": true,
+      "showApplyButton": false
+    },
+    "youtube": {
+      "enabled": true,
+      "showApplyButton": false
+    }
+  },
   "theme": {
+    "scheme": "tonal-spot",
     "targets": [
       "noctalia"
     ]
